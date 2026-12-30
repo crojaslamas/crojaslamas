@@ -16,16 +16,19 @@
   📍 Lima, Perú | 🎓 Cibertec
 </p>
 
+## 👨‍💻 Sobre mí
 
-Soy estudiante de Computación e Informática en Cibertec, interesado en el desarrollo de software y la creación de soluciones tecnológicas.
+Soy estudiante de **Computación e Informática en Cibertec**, enfocado en mi formación como desarrollador de software.
 
-Cuento con experiencia profesional en asistencia de TI, operaciones, seguridad corporativa, monitoreo CCTV y gestión operativa.
+Cuento con experiencia profesional en asistencia de TI, supervisión de operaciones, seguridad corporativa, monitoreo CCTV y gestión documental. Esta trayectoria me ha permitido desarrollar habilidades de responsabilidad, organización, resolución de problemas y trabajo en equipo.
 
-Actualmente estoy fortaleciendo mis conocimientos en programación Java, lógica de programación, bases de datos y desarrollo de aplicaciones.
+Actualmente estoy desarrollando mis habilidades en programación, especialmente en **Java**, lógica de programación y bases de datos.
 
-## 🎯 Objetivo profesional
+Me interesa construir aplicaciones que resuelvan problemas reales, mejorar continuamente mis habilidades técnicas y adquirir experiencia en el desarrollo de software.
 
-Desarrollarme como programador Java, fortaleciendo mis habilidades en desarrollo backend, bases de datos y buenas prácticas de programación.
+### 🎯 Mi objetivo profesional
+
+Orientar mi carrera hacia el desarrollo de software, especializándome progresivamente en Java, desarrollo backend y gestión de bases de datos.
 
 ## 📚 Actualmente aprendiendo
 
